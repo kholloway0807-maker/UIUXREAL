@@ -1,0 +1,17 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry-item.json",
+  "name": "web-gl-shader",
+  "type": "registry:component",
+  "title": "WebGL Shader",
+  "author": "designali-in (re-implemented, dependency-free)",
+  "description": "A fullscreen animated WebGL shader background. Raw WebGL, no three.js or external deps. Domain-warped fBm color field with configurable palette, speed and scale. Respects prefers-reduced-motion.",
+  "dependencies": [],
+  "registryDependencies": [],
+  "files": [
+    {
+      "path": "components/web-gl-shader.tsx",
+      "type": "registry:component",
+      "target": "components/ui/web-gl-shader.tsx"
+    }
+  ]
+}
